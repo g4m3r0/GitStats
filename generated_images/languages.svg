@@ -154,7 +154,7 @@
 
           <div>
             <span class="progress">
-              <span style="background-color: #DA5B0B;width: 47.51575%;" class="progress-item"></span><span style="background-color: #3178c6;width: 25.26590%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 11.88805%;" class="progress-item"></span><span style="background-color: #7355dd;width: 5.72648%;" class="progress-item"></span><span style="background-color: #e34c26;width: 3.55010%;" class="progress-item"></span><span style="background-color: #663399;width: 1.89154%;" class="progress-item"></span><span style="background-color: #f34b7d;width: 0.86095%;" class="progress-item"></span><span style="background-color: #EB8CEB;width: 0.72578%;" class="progress-item"></span><span style="background-color: #945db7;width: 0.67278%;" class="progress-item"></span><span style="background-color: #3572A5;width: 0.54088%;" class="progress-item"></span><span style="background-color: #c6538c;width: 0.42462%;" class="progress-item"></span><span style="background-color: #222c37;width: 0.26350%;" class="progress-item"></span><span style="background-color: #264b99;width: 0.16944%;" class="progress-item"></span><span style="background-color: #4F5D95;width: 0.12657%;" class="progress-item"></span><span style="background-color: #ff5a03;width: 0.11194%;" class="progress-item"></span><span style="background-color: #e38c00;width: 0.05294%;" class="progress-item"></span><span style="background-color: #f7523f;width: 0.04137%;" class="progress-item"></span><span style="background-color: #3D6117;width: 0.04074%;" class="progress-item"></span><span style="background-color: #fedf5b;width: 0.02961%;" class="progress-item"></span><span style="background-color: #89e051;width: 0.02868%;" class="progress-item"></span><span style="background-color: #aace60;width: 0.01979%;" class="progress-item"></span><span style="background-color: #dd1100;width: 0.01855%;" class="progress-item"></span><span style="background-color: #384d54;width: 0.01363%;" class="progress-item"></span><span style="background-color: #012456;width: 0.01174%;" class="progress-item"></span><span style="background-color: #C1F12E;width: 0.00487%;" class="progress-item"></span><span style="background-color: #dad8d8;width: 0.00189%;" class="progress-item"></span><span style="background-color: #41b883;width: 0.00067%;" class="progress-item"></span><span style="background-color: #701516;width: 0.00052%;" class="progress-item"></span><span style="background-color: #427819;width: 0.00044%;" class="progress-item"></span><span style="background-color: #15dcdc;width: 0.00031%;" class="progress-item"></span>
+              <span style="background-color: #DA5B0B;width: 47.36829%;" class="progress-item"></span><span style="background-color: #3178c6;width: 25.49560%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 11.85115%;" class="progress-item"></span><span style="background-color: #7355dd;width: 5.70871%;" class="progress-item"></span><span style="background-color: #e34c26;width: 3.53966%;" class="progress-item"></span><span style="background-color: #663399;width: 1.88731%;" class="progress-item"></span><span style="background-color: #f34b7d;width: 0.85827%;" class="progress-item"></span><span style="background-color: #EB8CEB;width: 0.72352%;" class="progress-item"></span><span style="background-color: #945db7;width: 0.67069%;" class="progress-item"></span><span style="background-color: #3572A5;width: 0.53920%;" class="progress-item"></span><span style="background-color: #c6538c;width: 0.42330%;" class="progress-item"></span><span style="background-color: #222c37;width: 0.26268%;" class="progress-item"></span><span style="background-color: #264b99;width: 0.16891%;" class="progress-item"></span><span style="background-color: #4F5D95;width: 0.12618%;" class="progress-item"></span><span style="background-color: #ff5a03;width: 0.11159%;" class="progress-item"></span><span style="background-color: #e38c00;width: 0.05278%;" class="progress-item"></span><span style="background-color: #f7523f;width: 0.04124%;" class="progress-item"></span><span style="background-color: #3D6117;width: 0.04062%;" class="progress-item"></span><span style="background-color: #fedf5b;width: 0.02951%;" class="progress-item"></span><span style="background-color: #89e051;width: 0.02860%;" class="progress-item"></span><span style="background-color: #aace60;width: 0.01973%;" class="progress-item"></span><span style="background-color: #dd1100;width: 0.01849%;" class="progress-item"></span><span style="background-color: #384d54;width: 0.01358%;" class="progress-item"></span><span style="background-color: #012456;width: 0.01170%;" class="progress-item"></span><span style="background-color: #C1F12E;width: 0.00485%;" class="progress-item"></span><span style="background-color: #dad8d8;width: 0.00188%;" class="progress-item"></span><span style="background-color: #41b883;width: 0.00067%;" class="progress-item"></span><span style="background-color: #701516;width: 0.00052%;" class="progress-item"></span><span style="background-color: #427819;width: 0.00044%;" class="progress-item"></span><span style="background-color: #15dcdc;width: 0.00031%;" class="progress-item"></span>
             </span>
           </div>
 
@@ -176,7 +176,7 @@
                         Jupyter Notebook
                     </span>
                     <span class="percent">
-                        47.52%
+                        47.37%
                     </span>
             </li>
             <li style="animation-delay: 150ms;">
@@ -195,7 +195,7 @@
                         TypeScript
                     </span>
                     <span class="percent">
-                        25.27%
+                        25.50%
                     </span>
             </li>
             <li style="animation-delay: 300ms;">
@@ -214,7 +214,7 @@
                         JavaScript
                     </span>
                     <span class="percent">
-                        11.89%
+                        11.85%
                     </span>
             </li>
             <li style="animation-delay: 450ms;">
@@ -233,7 +233,7 @@
                         C#
                     </span>
                     <span class="percent">
-                        5.73%
+                        5.71%
                     </span>
             </li>
             <li style="animation-delay: 600ms;">
@@ -252,7 +252,7 @@
                         HTML
                     </span>
                     <span class="percent">
-                        3.55%
+                        3.54%
                     </span>
             </li>
             <li style="animation-delay: 750ms;">
@@ -309,7 +309,7 @@
                         XSLT
                     </span>
                     <span class="percent">
-                        0.73%
+                        0.72%
                     </span>
             </li>
             <li style="animation-delay: 1200ms;">

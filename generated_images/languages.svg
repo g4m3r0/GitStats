@@ -154,7 +154,7 @@
 
           <div>
             <span class="progress">
-              <span style="background-color: #DA5B0B;width: 45.38967%;" class="progress-item"></span><span style="background-color: #3178c6;width: 26.28370%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 11.53655%;" class="progress-item"></span><span style="background-color: #7355dd;width: 7.04182%;" class="progress-item"></span><span style="background-color: #e34c26;width: 3.40233%;" class="progress-item"></span><span style="background-color: #663399;width: 1.90057%;" class="progress-item"></span><span style="background-color: #f34b7d;width: 0.82242%;" class="progress-item"></span><span style="background-color: #EB8CEB;width: 0.69330%;" class="progress-item"></span><span style="background-color: #945db7;width: 0.64268%;" class="progress-item"></span><span style="background-color: #ff5a03;width: 0.63747%;" class="progress-item"></span><span style="background-color: #3572A5;width: 0.51667%;" class="progress-item"></span><span style="background-color: #c6538c;width: 0.40562%;" class="progress-item"></span><span style="background-color: #222c37;width: 0.25171%;" class="progress-item"></span><span style="background-color: #4F5D95;width: 0.12091%;" class="progress-item"></span><span style="background-color: #264b99;width: 0.07647%;" class="progress-item"></span><span style="background-color: #e38c00;width: 0.05057%;" class="progress-item"></span><span style="background-color: #89e051;width: 0.04709%;" class="progress-item"></span><span style="background-color: #f7523f;width: 0.03952%;" class="progress-item"></span><span style="background-color: #3D6117;width: 0.03892%;" class="progress-item"></span><span style="background-color: #fedf5b;width: 0.02828%;" class="progress-item"></span><span style="background-color: #aace60;width: 0.01891%;" class="progress-item"></span><span style="background-color: #dd1100;width: 0.01772%;" class="progress-item"></span><span style="background-color: #012456;width: 0.01579%;" class="progress-item"></span><span style="background-color: #384d54;width: 0.01302%;" class="progress-item"></span><span style="background-color: #C1F12E;width: 0.00465%;" class="progress-item"></span><span style="background-color: #dad8d8;width: 0.00180%;" class="progress-item"></span><span style="background-color: #41b883;width: 0.00064%;" class="progress-item"></span><span style="background-color: #701516;width: 0.00049%;" class="progress-item"></span><span style="background-color: #427819;width: 0.00042%;" class="progress-item"></span><span style="background-color: #15dcdc;width: 0.00030%;" class="progress-item"></span>
+              <span style="background-color: #DA5B0B;width: 45.23145%;" class="progress-item"></span><span style="background-color: #3178c6;width: 26.28833%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 11.51539%;" class="progress-item"></span><span style="background-color: #7355dd;width: 7.05947%;" class="progress-item"></span><span style="background-color: #e34c26;width: 3.39047%;" class="progress-item"></span><span style="background-color: #663399;width: 1.90324%;" class="progress-item"></span><span style="background-color: #f34b7d;width: 0.81956%;" class="progress-item"></span><span style="background-color: #ff5a03;width: 0.81702%;" class="progress-item"></span><span style="background-color: #EB8CEB;width: 0.69088%;" class="progress-item"></span><span style="background-color: #945db7;width: 0.64044%;" class="progress-item"></span><span style="background-color: #3572A5;width: 0.51487%;" class="progress-item"></span><span style="background-color: #c6538c;width: 0.40420%;" class="progress-item"></span><span style="background-color: #222c37;width: 0.25083%;" class="progress-item"></span><span style="background-color: #4F5D95;width: 0.12049%;" class="progress-item"></span><span style="background-color: #264b99;width: 0.07621%;" class="progress-item"></span><span style="background-color: #e38c00;width: 0.05040%;" class="progress-item"></span><span style="background-color: #89e051;width: 0.04692%;" class="progress-item"></span><span style="background-color: #f7523f;width: 0.03938%;" class="progress-item"></span><span style="background-color: #3D6117;width: 0.03879%;" class="progress-item"></span><span style="background-color: #fedf5b;width: 0.02818%;" class="progress-item"></span><span style="background-color: #aace60;width: 0.01884%;" class="progress-item"></span><span style="background-color: #dd1100;width: 0.01766%;" class="progress-item"></span><span style="background-color: #012456;width: 0.01573%;" class="progress-item"></span><span style="background-color: #384d54;width: 0.01297%;" class="progress-item"></span><span style="background-color: #C1F12E;width: 0.00464%;" class="progress-item"></span><span style="background-color: #dad8d8;width: 0.00180%;" class="progress-item"></span><span style="background-color: #41b883;width: 0.00064%;" class="progress-item"></span><span style="background-color: #701516;width: 0.00049%;" class="progress-item"></span><span style="background-color: #427819;width: 0.00042%;" class="progress-item"></span><span style="background-color: #15dcdc;width: 0.00030%;" class="progress-item"></span>
             </span>
           </div>
 
@@ -176,7 +176,7 @@
                         Jupyter Notebook
                     </span>
                     <span class="percent">
-                        45.39%
+                        45.23%
                     </span>
             </li>
             <li style="animation-delay: 150ms;">
@@ -195,7 +195,7 @@
                         TypeScript
                     </span>
                     <span class="percent">
-                        26.28%
+                        26.29%
                     </span>
             </li>
             <li style="animation-delay: 300ms;">
@@ -214,7 +214,7 @@
                         JavaScript
                     </span>
                     <span class="percent">
-                        11.54%
+                        11.52%
                     </span>
             </li>
             <li style="animation-delay: 450ms;">
@@ -233,7 +233,7 @@
                         C#
                     </span>
                     <span class="percent">
-                        7.04%
+                        7.06%
                     </span>
             </li>
             <li style="animation-delay: 600ms;">
@@ -252,7 +252,7 @@
                         HTML
                     </span>
                     <span class="percent">
-                        3.40%
+                        3.39%
                     </span>
             </li>
             <li style="animation-delay: 750ms;">
@@ -296,6 +296,25 @@
             <li style="animation-delay: 1050ms;">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                          class="octicon" 
+                         style="fill:#ff5a03;"
+                         viewBox="0 0 16 16" 
+                         version="1.1" 
+                         width="16" 
+                         height="16">
+                            <path fill-rule="evenodd" 
+                                  d="M8 4a4 4 0 100 8 4 4 0 000-8z">
+                            </path>
+                    </svg>
+                    <span class="lang">
+                        Astro
+                    </span>
+                    <span class="percent">
+                        0.82%
+                    </span>
+            </li>
+            <li style="animation-delay: 1200ms;">
+                    <svg xmlns="http://www.w3.org/2000/svg" 
+                         class="octicon" 
                          style="fill:#EB8CEB;"
                          viewBox="0 0 16 16" 
                          version="1.1" 
@@ -312,7 +331,7 @@
                         0.69%
                     </span>
             </li>
-            <li style="animation-delay: 1200ms;">
+            <li style="animation-delay: 1350ms;">
                     <svg xmlns="http://www.w3.org/2000/svg" 
                          class="octicon" 
                          style="fill:#945db7;"
@@ -326,25 +345,6 @@
                     </svg>
                     <span class="lang">
                         Visual Basic .NET
-                    </span>
-                    <span class="percent">
-                        0.64%
-                    </span>
-            </li>
-            <li style="animation-delay: 1350ms;">
-                    <svg xmlns="http://www.w3.org/2000/svg" 
-                         class="octicon" 
-                         style="fill:#ff5a03;"
-                         viewBox="0 0 16 16" 
-                         version="1.1" 
-                         width="16" 
-                         height="16">
-                            <path fill-rule="evenodd" 
-                                  d="M8 4a4 4 0 100 8 4 4 0 000-8z">
-                            </path>
-                    </svg>
-                    <span class="lang">
-                        Astro
                     </span>
                     <span class="percent">
                         0.64%
@@ -366,7 +366,7 @@
                         Python
                     </span>
                     <span class="percent">
-                        0.52%
+                        0.51%
                     </span>
             </li>
             <li style="animation-delay: 1650ms;">
@@ -385,7 +385,7 @@
                         SCSS
                     </span>
                     <span class="percent">
-                        0.41%
+                        0.40%
                     </span>
             </li>
             <li style="animation-delay: 1800ms;">
